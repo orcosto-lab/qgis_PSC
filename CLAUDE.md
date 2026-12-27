@@ -2,6 +2,27 @@
 
 Read `AGENTS.md` first (and `qgis_mcp_plugin/AGENTS.md` for the plugin side). This file only holds the additions of the `psc` branch.
 
+## Instalación y uso de esta copia
+
+**Ubicación:** `MCP\qgis_PSC\CLAUDE.md`. Fork de `nkarasiak/qgis-mcp` (no del original
+`jjsantos01/qgis_mcp`, que solo admite QGIS 3.x). `main` sigue al original; los cambios
+propios van en la rama `psc`.
+
+- **Instalar:** `git clone -b psc https://github.com/orcosto-lab/qgis-mcp.git qgis_PSC`,
+  `python -m venv .venv` y `.venv\Scripts\python.exe -m pip install -e .` No hace falta `uv`.
+- **Registrar en Claude Desktop:** `.venv\Scripts\python.exe` con `src\qgis_mcp\server.py` y
+  `QGIS_MCP_TOOL_MODE=compound` (27 herramientas en vez de 126), para que ocupe menos en cada chat.
+- **El complemento de QGIS es una copia real, no un enlace.** QGIS no reconoció el enlace que
+  crea `install.py`: no usarlo. Copiar con `robocopy /E` la carpeta `qgis_mcp_plugin\` a
+  `%APPDATA%\QGIS\QGIS4\profiles\default\python\plugins\qgis_mcp_plugin\`.
+- **Repetir esa copia tras cada actualización del repositorio.**
+- **No pulsar "Apply Config"** en el complemento: descarga el servidor original de internet.
+- **No pulsar "Reinstalar" ni "Actualizar"** en el administrador de complementos de QGIS:
+  cambia esta copia por la oficial.
+- **Antes de usarlo:** activar el complemento "QGIS MCP" en QGIS e iniciar su servidor (puerto
+  TCP local 9876). Para comprobarlo desde Claude: `diagnose` debe responder `healthy`.
+- Está previsto ampliarlo: no tratarlo como una instalación cerrada.
+
 ## PyQGIS Reference Documentation
 
 Look up every class, method and enum signature in the API docs instead of relying on memory. The plugin supports QGIS 3.28-4.x, so check a new call against both ends of that range. As of 2026-10-29: `master` = 4.x development, stable = 4.2, LTR = 3.44.
