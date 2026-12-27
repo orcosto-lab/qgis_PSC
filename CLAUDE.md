@@ -8,7 +8,7 @@ Read `AGENTS.md` first (and `qgis_mcp_plugin/AGENTS.md` for the plugin side). Th
 `jjsantos01/qgis_mcp`, que solo admite QGIS 3.x). `main` sigue al original; los cambios
 propios van en la rama `psc`.
 
-- **Instalar:** `git clone -b psc https://github.com/orcosto-lab/qgis-PSC.git qgis_PSC`,
+- **Instalar:** `git clone -b psc https://github.com/orcosto-lab/qgis_PSC.git qgis_PSC`,
   `python -m venv .venv` y `.venv\Scripts\python.exe -m pip install -e .` No hace falta `uv`.
 - **Registrar en Claude Desktop:** `.venv\Scripts\python.exe` con `src\qgis_mcp\server.py` y
   `QGIS_MCP_TOOL_MODE=compound` (27 herramientas en vez de 126), para que ocupe menos en cada chat.
