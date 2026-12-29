@@ -25,17 +25,17 @@ propios van en la rama `psc`.
 
 ## PyQGIS Reference Documentation
 
-Look up every class, method and enum signature in the API docs instead of relying on memory. The plugin supports QGIS 3.28-4.x, so check a new call against both ends of that range. As of 2026-10-29: `master` = 4.x development, stable = 4.2, LTR = 3.44.
+Look up every class, method and enum signature in the API docs instead of relying on memory. The plugin supports QGIS 3.28-4.x, so check a new call against both ends of that range. As of 2026-12-29: `master` = 4.x development, stable = 4.4, LTR = 3.44.
 
 | Source | URL | Use |
 |---|---|---|
 | PyQGIS API 3.44 (LTR) | https://qgis.org/pyqgis/3.44/ | Baseline for signatures |
-| PyQGIS API 4.2 (stable) | https://qgis.org/pyqgis/4.2/ | Verify 4.x compatibility |
+| PyQGIS API 4.4 (stable) | https://qgis.org/pyqgis/4.4/ | Verify 4.x compatibility |
 | PyQGIS API master | https://qgis.org/pyqgis/master/ (builder index: https://qgis.github.io/pyqgis-api-docs-builder/master/) | 4.x development only - never the reference for the LTR |
 | Older API versions | `https://github.com/qgis/pyqgis-api-docs-builder/releases/download/3.28/pyqgis-docs-3.28.zip` (any version 3.0-4.0) | Check that a method exists in the minimum supported 3.28 |
 | API changes | https://api.qgis.org/api/master/api_break.html | Backwards-incompatible changes between releases; read before adding an enum to `compat.py` |
 | C++ API | https://qgis.org/api/3.44/ | PyQGIS is nearly identical to it |
-| PyQGIS Cookbook | https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/ (use `4.2` instead of `3.44` for the stable release) | Usage patterns; does not replace the API signature |
+| PyQGIS Cookbook | https://docs.qgis.org/3.44/en/docs/pyqgis_developer_cookbook/ (use `4.4` instead of `3.44` for the stable release) | Usage patterns; does not replace the API signature |
 
 Cookbook chapters by plugin area (by title): project - 2 Loading Projects; layers - 3 Loading Layers, 5 Raster, 6 Vector; features and expression filters - 6, 11 Expressions; canvas - 9 Using the Map Canvas; layout and rendering - 10 Map Rendering and Printing; `transform_coordinates` - 8 Projections Support; settings - 12; long-running work - 15 Tasks.
 
